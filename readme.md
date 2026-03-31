@@ -19,6 +19,13 @@ Tested on kubuntu 24.04 LTS with bash. Should work on any Unix-like system with 
 
 ## Usage
 
+Single line command to setup the script, just run this in your project directory:
+```bash
+mkdir -p scripts && curl -fsSL https://raw.githubusercontent.com/nema138/Expo_project_setup_script/main/setup-expo.sh -o scripts/setup-expo.sh && chmod +x scripts/setup-expo.sh && ./scripts/setup-expo.sh
+```
+
+Or if you don't have curl or want to review the script first, you can do it manually:
+
 1. Clone the repository or copy the script to your project directory.
 2. Make the script executable:
     ```bash
